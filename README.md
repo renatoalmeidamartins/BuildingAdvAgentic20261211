@@ -35,3 +35,11 @@
     - [The future of managing agents at scale: AWS Agent Registry now in preview](https://aws.amazon.com/blogs/machine-learning/the-future-of-managing-agents-at-scale-aws-agent-registry-now-in-preview/)
     - [Supported record types and descriptors](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-supported-record-types.html)
 - [Search for tools in your AgentCore gateway with a natural language query](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway-using-mcp-semantic-search.html)
+- MCP Inspector [page](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) and [repo](https://github.com/modelcontextprotocol/inspector)
+- Deploying to and building for Agentcore
+    - [Agentcore CLI](https://github.com/aws/agentcore-cli)
+    - **DEPRECATED**: [Starter toolkit](https://github.com/aws/bedrock-agentcore-starter-toolkit)
+- List of Open Source MCP Servers for AWS as [GitHub pages](https://awslabs.github.io/mcp/) and [plain README](https://github.com/awslabs/mcp)
+- [The Agentic AI Security Scoping Matrix: A framework for securing autonomous AI systems](https://aws.amazon.com/blogs/security/the-agentic-ai-security-scoping-matrix-a-framework-for-securing-autonomous-ai-systems/)
+- [OWASP's LLM top 10](https://genai.owasp.org/llm-top-10/)
+- [OWASP Top 10 For Agentic Applications 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/)
