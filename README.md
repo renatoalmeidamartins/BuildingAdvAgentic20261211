@@ -4,3 +4,9 @@
 ## Course links
 - [What is Prompt Engineering?](https://aws.amazon.com/what-is/prompt-engineering/)
 - ReAct: Synergizing Reasoning and Acting in Language Models: [blog](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/) and [research paper](https://arxiv.org/pdf/2210.03629)
+- [The neural network zoo](https://www.asimovinstitute.org/neural-network-zoo/)
+- [Spatial transformer networks](https://arxiv.org/pdf/1506.02025)
+- [Attention Is All You Need](https://arxiv.org/pdf/1706.03762)
+- [What are Transformers in Artificial Intelligence?](https://aws.amazon.com/what-is/transformers-in-artificial-intelligence/)
+- [Circuit breaker pattern ](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/circuit-breaker.html)
+- [What is RAG (Retrieval-Augmented Generation)?](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
