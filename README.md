@@ -2,6 +2,9 @@
 ## Access to labs, course materials and survey
 - [Labs and courseware](https://us-east-1.student.classrooms.aws.training/class/ilt%23nSNzximAjoF5CLPtR52RKN)
 - Access to the survey is throubh [MyClass](https://myclass.skillbuilder.aws). Go to the "Past classes" section, and the "Evaluation survey" button will be there.
+## My contact info
+- [Linkedin profile](https://www.linkedin.com/in/renatodealmeidamartins)
+- renatoalmeidamartins@gmail.com
 ## Course links
 - [What is Prompt Engineering?](https://aws.amazon.com/what-is/prompt-engineering/)
 - ReAct: Synergizing Reasoning and Acting in Language Models: [blog](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/) and [research paper](https://arxiv.org/pdf/2210.03629)
